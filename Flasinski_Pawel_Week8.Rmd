@@ -1,0 +1,44 @@
+---
+title: "Flasinski_Pawel_Week8"
+author: "Pawel Flasinski"
+date: "2025-12-10"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Summary of What I Learned Over 8 Weeks
+
+### Week 1: Introduction to Predictive Modeling
+- Learned how to load data into R and understand the overall workflow of predictive modeling.  
+- Gained familiarity with evaluation metrics such as RMSE and R-squared, and explored the bias–variance tradeoff.
+
+### Week 2: Data Cleaning and Exploratory Data Analysis (EDA)
+- Practiced handling missing data, identifying outliers, and preparing variables for modeling.  
+- Used plots and summary statistics to uncover patterns and potential data issues.
+
+### Week 3: Linear Regression and Model Diagnostics
+- Learned how to fit simple and multiple linear regression models and interpret model coefficients.  
+- Used diagnostic tools to assess homoscedasticity, linearity, and residual normality.
+
+### Week 4: Logistic Regression for Classification
+- Learned how logistic regression models the probability of a binary response using the logit link.  
+- Explored evaluation concepts such as precision, recall, sensitivity, and specificity.
+
+### Week 5: Generalized Linear Models (GLMs)
+- Applied Poisson and Gamma regression and learned when each distribution is appropriate.  
+- Explored advantages and disadvantages of GLMs, including flexibility and sensitivity to distributional assumptions.
+
+### Week 6: Decision Trees and Random Forests
+- Learned how decision trees partition data using impurity measures like Gini index and entropy.  
+- Explored how random forests reduce variance through bagging and how variable importance is computed.
+
+### Week 7: Unsupervised Learning and Clustering
+- Learned how k-means clustering works and how scaling influences cluster formation.  
+- Applied cluster validation techniques such as the elbow method and the gap statistic.
+
+### Week 8: Git and GitHub Workflow
+- Learned essential Git commands including `git add`, `git commit`, and `git push` for version control.  
+- Explored how GitHub supports collaboration through branching, pull requests, and project organization.
